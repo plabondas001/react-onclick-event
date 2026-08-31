@@ -8,7 +8,7 @@ function App() {
   
   return (
     <>
-    <button onClick={handleClick}>Click Me</button>
+    <button className='btn' onClick={handleClick}>Click Me</button>
     </>
   )
 }
